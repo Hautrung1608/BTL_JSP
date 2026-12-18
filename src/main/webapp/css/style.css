@@ -73,5 +73,3 @@ input:focus, select:focus, textarea:focus { outline: 2px solid #90cdf4; border-c
 .alert { padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; }
 .alert-success { background: #f0fff4; color: #276749; border: 1px solid #9ae6b4; }
 .alert-error { background: #fff5f5; color: #c53030; border: 1px solid #feb2b2; }
-
-.footer { text-align: center; color: #94a3b8; font-size: 13px; padding: 24px; }
